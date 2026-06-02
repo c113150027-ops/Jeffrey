@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>記憶裁縫師 | The Memory Tailor</title>
+    <link rel="preload" as="image" href="assets/memory-tailor-hero.png" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <canvas id="memory-rain" aria-hidden="true"></canvas>
+
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="回到首頁">記憶裁縫師</a>
+      <nav class="nav" aria-label="企劃導覽">
+        <a href="#story">故事</a>
+        <a href="#characters">人物</a>
+        <a href="#visual">視覺</a>
+        <a href="#market">市場</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-media">
+          <img src="assets/memory-tailor-hero.png" alt="新霓虹市雨夜中，記憶裁縫師的工作室與神經織布機" />
+        </div>
+        <div class="hero-copy">
+          <p class="kicker">原創影集 · 8 集 · 45 分鐘</p>
+          <h1 id="hero-title">記憶裁縫師</h1>
+          <p class="subtitle">The Memory Tailor</p>
+          <p class="logline">
+            在記憶可以被買賣與修改的未來，一名專門幫人刪除痛苦回憶的裁縫師，意外在客戶腦海中看見了自己被抹除的殺人現場。
+          </p>
+          <div class="hero-actions" aria-label="快速導覽">
+            <a class="button primary" href="#story">讀取企劃</a>
+            <a class="button ghost" href="#characters">查看人物</a>
+          </div>
+        </div>
+        <aside class="signal-panel" aria-label="項目概要">
+          <span>類型</span>
+          <strong>賽博龐克 / 懸疑驚悚 / 心理哲學</strong>
+          <span>核心受眾</span>
+          <strong>18-35 歲科幻與懸疑觀眾</strong>
+        </aside>
+      </section>
+
+      <section class="section overview" id="story">
+        <div class="section-heading">
+          <p class="kicker">Synopsis</p>
+          <h2>一座城市，把痛苦剪成商品。</h2>
+        </div>
+        <div class="synopsis">
+          <p>
+            2136 年，新霓虹市。人類透過神經晶片存儲記憶，而痛苦的往事可以像舊衣服一樣被剪裁。蘇木是城內頂尖的記憶裁縫，孤僻、失眠，對世界始終保持距離。
+          </p>
+          <p>
+            某日，一位神祕女子要求刪除情傷。蘇木進入她的意識深處，卻發現一段與自己有關的殘暴記憶：十年前的大火、消失的血鑰匙，以及一場他完全不記得的殺人現場。
+          </p>
+          <p>
+            當他追查真相，才意識到自己的人生、性格與道德感，可能都是某個更高級的裁縫編織出的偽造品。
+          </p>
+        </div>
+      </section>
+
+      <section class="section premise-grid" aria-label="核心設定">
+        <article>
+          <span class="number">01</span>
+          <h3>記憶委託案</h3>
+          <p>每集處理一個獨立記憶案件，從情傷、罪惡感、創傷到身分竄改，逐步逼近主線陰謀。</p>
+        </article>
+        <article>
+          <span class="number">02</span>
+          <h3>神經織布機</h3>
+          <p>復古紡織機零件與全息投影交錯，記憶被拉成光纖般的線，再被剪裁、縫補與覆寫。</p>
+        </article>
+        <article>
+          <span class="number">03</span>
+          <h3>集體記憶壟斷</h3>
+          <p>涅槃公司用合法療癒包裝非法實驗，將整座城市變成可被遠端編輯的心理資料庫。</p>
+        </article>
+      </section>
+
+      <section class="section characters" id="characters">
+        <div class="section-heading">
+          <p class="kicker">Characters</p>
+          <h2>所有人都藏著被縫過的裂口。</h2>
+        </div>
+        <div class="character-grid">
+          <article class="character-card active" data-character="sumu">
+            <button type="button">
+              <span>蘇木</span>
+              <small>孤獨的天才 / 被竄改者</small>
+            </button>
+          </article>
+          <article class="character-card" data-character="anna">
+            <button type="button">
+              <span>安娜</span>
+              <small>逃亡的權貴 / 記憶載體</small>
+            </button>
+          </article>
+          <article class="character-card" data-character="tailor">
+            <button type="button">
+              <span>裁縫大師</span>
+              <small>造物主 / 神經架構師</small>
+            </button>
+          </article>
+        </div>
+        <div class="character-detail" id="character-detail" aria-live="polite">
+          <p class="tag">主角</p>
+          <h3>蘇木 Sumu</h3>
+          <p>技術高超的記憶裁縫，患有嚴重失眠症。他以為自己是孤兒，卻發現背景檔案全是數位偽造。</p>
+        </div>
+      </section>
+
+      <section class="section visual" id="visual">
+        <div class="section-heading">
+          <p class="kicker">Visual & Tone</p>
+          <h2>現實是冷的，記憶是過曝的。</h2>
+        </div>
+        <div class="visual-board">
+          <div class="tone reality">
+            <h3>現實</h3>
+            <p>低彩度、高對比。雨夜、霓虹燈殘影、生鏽金屬、潮濕街巷，讓城市像一台老化但仍在運轉的機器。</p>
+          </div>
+          <div class="tone memory">
+            <h3>記憶</h3>
+            <p>超現實色調。情緒波動時，回憶會變成過曝暖色、噪點斷訊、或像布料抽絲般裂解。</p>
+          </div>
+          <div class="workshop">
+            <h3>蘇木工作室</h3>
+            <p>老式打字機、紡織機零件、透明神經導線與未來全息投影共存，形成科技高端、生活低限的衝突。</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section market" id="market">
+        <div class="section-heading">
+          <p class="kicker">Market Edge</p>
+          <h2>懸疑外殼，哲學內核，單元劇推進長線陰謀。</h2>
+        </div>
+        <div class="market-list">
+          <article>
+            <h3>獨特視角</h3>
+            <p>從「記憶的物理縫補」切入，讓心理創傷具備可視化、可操作、可背叛的戲劇張力。</p>
+          </article>
+          <article>
+            <h3>社會共鳴</h3>
+            <p>如果痛苦能被刪除，人還是原本的人嗎？故事連結數位隱私、自我認同與情感商品化。</p>
+          </article>
+          <article>
+            <h3>高延展性</h3>
+            <p>每集一個記憶委託案，同時推進血鑰匙與裁縫大師主線，兼具單元完成度與追劇鉤子。</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section progress">
+        <div>
+          <p class="kicker">Development</p>
+          <h2>開發進度</h2>
+        </div>
+        <ul>
+          <li>已完成 Pilot 試播集分鏡腳本</li>
+          <li>已完成第一季大綱</li>
+          <li>已初步設定「神經織布機」視覺原型</li>
+        </ul>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>《記憶裁縫師》The Memory Tailor · Original Series Pitch</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
